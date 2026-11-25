@@ -3,15 +3,6 @@
 Our presentation for the data science project is in [reveal.js](https://revealjs.com/).
 See below for how to set it up on your local machine and how to get started.
 
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
-- [Our Presentation: Setup and how to run](#our-presentation-setup-and-how-to-run)
-  - [Table of Contents ](#table-of-contents)
-  - [Installing Dependencies](#installing-dependencies)
-
-<!-- markdown-toc end -->
- 
 ## Installing Dependencies
 
 We make use of the [external markdown plugin](https://revealjs.com/markdown/#external-markdown) of reveal.js,
