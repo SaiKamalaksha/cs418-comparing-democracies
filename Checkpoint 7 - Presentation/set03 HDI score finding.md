@@ -1,3 +1,7 @@
+# Human Development and Democracy
+
+---
+
 ## Is human development higher in more democratic countries?
 
 - We compared 2022 EIU Democracy Index scores with UNDP HDI and inequality-adjusted HDI (IHDI).

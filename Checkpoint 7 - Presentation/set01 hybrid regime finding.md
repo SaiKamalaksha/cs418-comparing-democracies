@@ -1,3 +1,7 @@
+# Hybrid regimes
+
+---
+
 ## Did hybrid regimes have bigger swings in democracy scores?
 
 - We grouped countries by their 2010 regime type in the EIU Democracy Index.
