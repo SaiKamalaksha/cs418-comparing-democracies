@@ -22,7 +22,7 @@ A typical hybrid regime’s score changed about 2.4 times as much per year as a 
 <tr><td>Full democracies</td><td>0.06 points</td></tr>
 </tbody>
 </table>
-<img src="https://raw.githubusercontent.com/SaiKamalaksha/cs418-comparing-democracies/main/Checkpoint%206%20-%20Narrative%20Analysis/figures/daniel_hybrid_variation.png" alt="Typical yearly score change by 2010 regime type" style="flex:1.6; min-width:0; max-height:420px; object-fit:contain;">
+<img src="assets/daniel_hybrid_variation.png" alt="Typical yearly score change by 2010 regime type" style="flex:1.6; min-width:0; max-height:420px; object-fit:contain;">
 </div>
 
 Note:
