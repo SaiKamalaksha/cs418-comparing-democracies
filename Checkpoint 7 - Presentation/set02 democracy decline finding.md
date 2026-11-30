@@ -5,12 +5,12 @@ Transition from the hybrid-regime finding: we also wanted to identify where espe
 
 ---
 
-## Selected North American comparison showed concentrated declines
+## Selected North American Comparison Showed Concentrated Declines
 
 - From **2006 to 2022**, the 12-country comparison group averaged a **−0.89-point** EIU change.
 - Canada and the United States averaged **−0.28 points**.
 
-<img src="figures/don_north_america_score_change_2006_2022.png" alt="EIU Democracy Index changes for 14 selected North American countries, 2006–2022" style="max-height:430px; max-width:95%; object-fit:contain;">
+<img src="./figures/don_north_america_score_change_2006_2022.png" alt="EIU Democracy Index changes for 14 selected North American countries, 2006–2022" style="max-height:430px; max-width:95%; object-fit:contain;">
 
 Note:
 These are country-level, unweighted averages over deliberately selected groups: 12 countries in the comparison group, plus Canada and the United States.
@@ -22,13 +22,13 @@ The 12-country group's average change was about −0.08 from 2006 to 2014 and �
 
 ## Five countries account for about 80% of the group's net decline
 
-| Country | EIU change, 2006–2022 |
-|:--|--:|
-| Nicaragua | −3.18 |
-| Mexico | −1.42 |
-| Guatemala | −1.39 |
-| Haiti | −1.38 |
-| El Salvador | −1.16 |
+| Country     | EIU change, 2006–2022 |
+|:------------|----------------------:|
+| Nicaragua   |                 −3.18 |
+| Mexico      |                 −1.42 |
+| Guatemala   |                 −1.39 |
+| Haiti       |                 −1.38 |
+| El Salvador |                 −1.16 |
 
 **Together: −8.53 of −10.66 total points** across the selected 12-country group's net score change.
 
@@ -39,9 +39,9 @@ This gives us a principled set of five cases to investigate rather than a handfu
 
 ---
 
-## The large EIU declines coincided with institutional weakening
+## Large EIU Declines Coincided with Institutional Weakening
 
-- We compared **2014 and 2022 V-Dem estimates** for four dimensions: clean elections, freedom of expression, judicial constraints, and legislative constraints.
+- Looked at **2014 and 2022 V-Dem estimates** for four dimensions: clean elections, freedom of expression, judicial constraints, and legislative constraints.
 - **19 of 20** country–component estimates went down.
 - Only **9 of 20** declines met our conservative uncertainty-separation rule.
 
@@ -55,13 +55,16 @@ Possible contextual examples from the notebook: Nicaragua and El Salvador faced 
 
 ---
 
-## What the evidence does—and does not—show
+## The big idea 
 
-- The institutional declines were **broad, but not uniform**: Mexico's clean-elections estimate rose slightly (**+0.023**) from 2014 to 2022.
-- The two indices agreed more in **score levels** than in **year-to-year changes**.
-- **Association is not causation:** both EIU and V-Dem use expert-coded assessments of related political conditions.
+- Broad but nonuniform institutional declines: 
+  - Mexico's clean-elections estimate rose slightly (+0.023) from 2014 to 2022.
+- Association is not causation: both EIU and V-Dem use expert-coded assessments of related political conditions.
+  - Maybe they go to the same bars?
+<!-- - Two datasets agreed more in **score levels** than in **year-to-year changes**. -->
 
-**Takeaway:** Large EIU declines often coincided with weakening democratic institutions, but not every institution moved together.
+**Takeaway:** 
+Large EIU declines tended to coincide with weakening democratic institutions, but not every institution moved together.
 
 Note:
 The four annual-change correlations with EIU were modest (r ≈ 0.12–0.39), so it would be misleading to say the indices tracked every annual change closely.
