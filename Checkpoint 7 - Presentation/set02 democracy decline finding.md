@@ -5,7 +5,7 @@ Transition from the hybrid-regime finding: we also wanted to identify where espe
 
 ---
 
-## NA Comparison Showed Concentrated Declines
+**North American Comparison Showed Concentrated Declines**
 
 <img src="assets/don_north_america_score_change_2006_2022.png" alt="EIU Democracy Index changes for 14 selected North American countries, 2006–2022" style="display:block; width:100%; height:auto; max-height:520px; object-fit:contain; margin:0 auto;">
 
@@ -67,14 +67,16 @@ Possible contextual examples from the notebook: Nicaragua and El Salvador faced 
 - Broad but nonuniform institutional declines: 
   - Mexico's clean-elections estimate rose slightly (+0.023) from 2014 to 2022.
 - Association is not causation: both EIU and V-Dem use expert-coded assessments of related political conditions.
-  - Maybe they go to the same bars?
-<!-- - Two datasets agreed more in **score levels** than in **year-to-year changes**. -->
-
-**Takeaway:** 
-Large EIU declines tended to coincide with weakening democratic institutions, but not every institution moved together.
-
+  - *Maybe they go to the same bars?*
+  
 Note:
 The four annual-change correlations with EIU were modest (r ≈ 0.12–0.39), so it would be misleading to say the indices tracked every annual change closely.
 Both projects may draw on overlapping public evidence and expert judgments: agreement provides contextual support, not an entirely independent verification or a causal explanation.
 The result is limited to five selected high-decline countries and should not be generalized to all countries.
 Transition to the final finding: after examining change and institutions, we also asked how the level of democracy relates to human development.
+
+---
+
+
+**Takeaway:** 
+Large EIU declines tended to coincide with weakening democratic institutions, but not every institution moved together.
