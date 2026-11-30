@@ -5,12 +5,19 @@ Transition from the hybrid-regime finding: we also wanted to identify where espe
 
 ---
 
-## Selected North American Comparison Showed Concentrated Declines
+## NA Comparison Showed Concentrated Declines
 
-- From **2006 to 2022**, the 12-country comparison group averaged a **−0.89-point** EIU change.
-- Canada and the United States averaged **−0.28 points**.
+<img src="assets/don_north_america_score_change_2006_2022.png" alt="EIU Democracy Index changes for 14 selected North American countries, 2006–2022" style="display:block; width:100%; height:auto; max-height:520px; object-fit:contain; margin:0 auto;">
 
-<img src="./figures/don_north_america_score_change_2006_2022.png" alt="EIU Democracy Index changes for 14 selected North American countries, 2006–2022" style="max-height:430px; max-width:95%; object-fit:contain;">
+---
+
+<div style="display:flex; align-items:center; gap:1em;">
+<ul style="flex:1; text-align:left; font-size:0.8em;">
+<li>From <strong>2006 to 2022</strong>, the 12-country comparison group averaged a <strong>−0.89-point</strong> EIU change.</li>
+<li>Canada and the United States averaged <strong>−0.28 points</strong>.</li>
+</ul>
+<img src="assets/don_north_america_score_change_2006_2022.png" alt="EIU Democracy Index changes for 14 selected North American countries, 2006–2022" style="flex:1.6; min-width:0; max-height:430px; object-fit:contain;">
+</div>
 
 Note:
 These are country-level, unweighted averages over deliberately selected groups: 12 countries in the comparison group, plus Canada and the United States.
@@ -45,7 +52,7 @@ This gives us a principled set of five cases to investigate rather than a handfu
 - **19 of 20** country–component estimates went down.
 - Only **9 of 20** declines met our conservative uncertainty-separation rule.
 
-<img src="figures/don_vdem_component_changes_2014_2022.png" alt="Changes in four V-Dem institutional components from 2014 to 2022 for five countries" style="max-height:410px; max-width:96%; object-fit:contain;">
+<img src="assets/don_vdem_component_changes_2014_2022.png" alt="Changes in four V-Dem institutional components from 2014 to 2022 for five countries" style="max-height:410px; max-width:96%; object-fit:contain;">
 
 Note:
 The four V-Dem components each range from 0 to 1 and measure different concepts; they are not EIU-score points.
