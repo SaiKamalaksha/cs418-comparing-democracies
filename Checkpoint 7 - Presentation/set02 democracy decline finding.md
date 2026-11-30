@@ -48,11 +48,14 @@ This gives us a principled set of five cases to investigate rather than a handfu
 
 ## Large EIU Declines Coincided with Institutional Weakening
 
-- Looked at **2014 and 2022 V-Dem estimates** for four dimensions: clean elections, freedom of expression, judicial constraints, and legislative constraints.
-- **19 of 20** country–component estimates went down.
-- Only **9 of 20** declines met our conservative uncertainty-separation rule.
-
-<img src="assets/don_vdem_component_changes_2014_2022.png" alt="Changes in four V-Dem institutional components from 2014 to 2022 for five countries" style="max-height:410px; max-width:96%; object-fit:contain;">
+<div style="display:flex; align-items:center; gap:1em;">
+<ul style="flex:1.2; text-align:left; font-size:0.8em;">
+<li>Looked at <strong>2014 and 2022 V-Dem estimates</strong> for four dimensions: clean elections, freedom of expression, judicial constraints, and legislative constraints.</li>
+<li><strong>19 of 20</strong> country–component estimates went down.</li>
+<li>Only <strong>9 of 20</strong> declines met our conservative uncertainty-separation rule.</li>
+</ul>
+<img src="assets/don_vdem_component_changes_2014_2022.png" alt="Changes in four V-Dem institutional components from 2014 to 2022 for five countries" style="flex:1; min-width:0; max-height:500px; object-fit:contain;">
+</div>
 
 Note:
 The four V-Dem components each range from 0 to 1 and measure different concepts; they are not EIU-score points.
