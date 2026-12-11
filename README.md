@@ -1,3 +1,5 @@
+**[Read the one-page summary of this project](PUBLIC-REPORT.md)**
+
 # Comparing Democracies
 
 This project looks at how democracy relates to human development and how democracy scores changed over time.
